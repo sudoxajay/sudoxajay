@@ -1,4 +1,9 @@
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:650000,100:180018&height=220&section=header&text=SUDO%20X%20AJAY&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SHINOBI%20DEVELOPER%20%7C%20CODE%20FROM%20THE%20SHADOWS&descAlignY=60&descSize=13"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=FF3333&center=true&vCenter=true&width=600&lines=Welcome+to+my+Shinobi+World;I+am+SUDO+X+AJAY;Go+%7C+Python+%7C+Backend+Developer;Code+is+my+Ninja+Way;Never+Stop+Building+%F0%9F%94%A5"/><br/><img src="https://komarev.com/ghpvc/?username=sudoxajay&label=SHINOBI+VISITORS&color=8B0000&style=for-the-badge"/></div>---
+
+<div align="center">
+  <img width="100%" src="OBITO_GIF_URL" />
+  <h1>SUDO X AJAY</h1>
+  <h3>SHINOBI DEVELOPER</h3>
+</div>
 
 🩸 ABOUT THE SHINOBI
 
