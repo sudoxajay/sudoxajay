@@ -1,9 +1,9 @@
 
 <div align="center">
-  <img width="100%" src="OBITO_GIF_URL" />
+  <img width="100%" src="https://www.icegif.com/wp-content/uploads/2025/08/obito-uchiha-icegif-6.gif" />
   <h1>SUDO X AJAY</h1>
   <h3>SHINOBI DEVELOPER</h3>
-</div>
+</div
 
 🩸 ABOUT THE SHINOBI
 
