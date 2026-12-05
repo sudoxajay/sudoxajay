@@ -31,7 +31,7 @@ Motto: "My Code, My Rules."
 
 <div align="center"><a href="https://github.com/sudoxajay/ANAYAMUSIC">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=sudoxajay&repo=ANAYAMUSIC&theme=tokyonight&hide_border=true"/>
-</a><a href="https://github.com/sudoxajay/Anayamusicapi">
+</a><a href="https://github.com/sudoxajay/Anaya">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=sudoxajay&repo=Anayamusicapi&theme=tokyonight&hide_border=true"/>
 </a></div>---
 
